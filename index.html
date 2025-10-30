@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Portfoliom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Shohjahon Davletov</h1>
+            <nav>
+                <ul>
+                    <li><a href="#haqida">Haqida</a></li>
+                    <li><a href="#loyihalar">Loyihalar</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="haqida" class="container">
+            <h2>Haqida</h2>
+            <p>Salom! Men HTML, CSS, JavaScript, ct.js va Git/GitHub texnologiyalarini o'rganayotgan yoshman. Mening maqsadim - zamonaviy web-dasturchi bo'lish.</p>
+            <button onclick="showMessage()" class="btn">Ko'proq ma'lumot</button>
+        </section>
+
+        <section id="loyihalar" class="container">
+            <h2>Loyihalar</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>HTML/CSS Loyiha</h3>
+                    <p>Responsive web-sayt yaratish</p>
+                </div>
+                <div class="project-card">
+                    <h3>JavaScript Loyiha</h3>
+                    <p>Interaktiv o'yin yaratish</p>
+                </div>
+                <div class="project-card">
+                    <h3>ct.js Loyiha</h3>
+                    <p>2D o'yin ishlab chiqish</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontakt" class="container">
+            <h2>Kontakt</h2>
+            <div class="contact-info">
+                <p>Email: shohajahon1234@gmail.com</p>
+                <p>Telegram: @crazyeuvdi</p>
+                <p>GitHub: github.com/shohahon20-commits</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Barcha huquqlar himoyalangan</p>
+        </div>
+    </footer>
+
+    <script>
+        // Yilni avtomatik yangilash
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Interaktiv xabar
+        function showMessage() {
+            alert("Salom! Men hozirda dasturlash sohasida o'z bilimlarimni oshirib kelmoqdaman!");
+        }
+    </script>
+</body>
+</html>
